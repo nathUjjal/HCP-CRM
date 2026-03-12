@@ -1,0 +1,51 @@
+1. log_interaction - New interactions
+Met Dr. Sharma today for a meeting. Discussed hair growth product efficacy and shared a clinical brochure. He was very receptive. Sentiment positive. Follow up in 2 weeks.
+Called Mr. Tomahawk this morning. He had concerns about side effects of the treatment. Negative sentiment. Need to send him safety data sheet.
+Email sent to Dr. Patel about OncoBoost Phase III trial results. She requested 5 samples for evaluation. Outcomes pending.
+Had a conference discussion with Dr. Meera Rao on diabetes management protocols. Shared the latest efficacy deck and agreed to reconnect next Tuesday. Sentiment positive.
+Quick call with someone from Apollo Hospital, positive vibes.
+
+2. search_hcp_interactions - Search and retrieval
+Show all interactions with Dr. Sharma
+Find interactions about hair growth products
+Search interactions with Dr. Patel
+Lookup interactions about side effects
+List interactions with Apollo Hospital
+
+3. get_interaction_summary - Fetch summaries
+Summarize my last interaction with Dr. Sharma
+Give me a summary of the interaction with Dr. Patel
+Summarize my latest interaction about hair growth products
+Give me the summary of the Apollo Hospital interaction
+
+4. edit_interaction - Direct field updates
+Update the sentiment to Positive and add that he agreed to a follow-up meeting next Friday
+Change the outcomes to: HCP confirmed interest in samples. Add follow-up action: send product comparison sheet.
+Update yesterday's meeting with Dr. Sharma, change topics to hair loss treatment and scalp care
+Change the date to next Friday and add follow-up action: send revised efficacy brochure
+Update the topics to treatment adherence and patient counseling
+
+5. edit_interaction - Ambiguous but should still edit
+Dr. Sharma mentioned he wants 3 more samples in our last call
+Mr. Tomahawk asked for 2 more samples in the previous call
+Dr. Patel agreed to a follow-up call next Monday in our last meeting
+Apollo Hospital contact requested 4 samples in the last call
+
+6. suggest_follow_up_actions - AI suggestions
+What follow-up actions should I take for my last interaction with Dr. Sharma?
+Suggest next steps for the Tomahawk interaction
+What should I do after my latest interaction with Dr. Patel?
+Recommend follow-up actions for the Apollo Hospital call
+
+7. Combined multi-tool scenarios
+Find interactions with Dr. Sharma and summarize the latest one
+Summarize my last interaction with Dr. Sharma and suggest next steps
+Show all interactions about samples and summarize the latest one
+
+8. Edge cases worth testing
+yesterday was a meeting with Mr. Dey, the topics to hair loss treatment and scalp care
+Mr. Dey mentioned he wants 3 more samples in our last call
+Update the sentiment to Negative and add that he needs a safety data sheet by tomorrow
+Change topics to scalp care and add follow-up action: schedule demo next Wednesday
+Summarize my last interaction with Mr. Dey
+Suggest next steps for my latest interaction with Mr. Dey
